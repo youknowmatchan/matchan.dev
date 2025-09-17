@@ -2,7 +2,7 @@
   <title>Home</title>
 </svelte:head>
 
-<div class="border-2 rounded-xl border-ctp-green-500 p-12 flex justify-center">
+<div class=" rounded-xl border-ctp-green-500 p-12 flex justify-center">
   <div class="flex items-start gap-8 max-w-6xl w-full pt-40 pb-40">
     <div class="flex-1">
       <h1 class="text-3xl">Nattapong Arun (<span class="text-ctp-green-500">matchan</span>)</h1>
@@ -16,8 +16,9 @@
         <a class="text-ctp-green-300" href="https://github.com/youknowmatchan" target="_blank" rel="noopener noreferrer">Github</a>, 
         <a class="text-ctp-green-300" href="https://www.instagram.com/youknowmatchan/" target="_blank" rel="noopener noreferrer">Instagram</a>, 
         <a class="text-ctp-green-300" href="https://twitter.com/youknowmatchan" target="_blank" rel="noopener noreferrer">X (Twitter)</a> for posts and any cool stuff!
-         you can also see the About page to know more about me.
+         you can also see the <a class="text-ctp-green-300" href="/about">about</a> page to know more about me.
       </p>
+      
     </div>
 
     <div>
