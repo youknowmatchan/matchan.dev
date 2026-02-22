@@ -3,7 +3,7 @@
     <div class="text-left">
       <a href="/">Matchan</a>
     </div>
-    <div class="text-right flex space-x-4">
+    <div class="text-right flex space-x-6">
       <a href="/about">About</a>
       <a href="/blog">Blog</a>
       <a href="/project">Projects</a>
