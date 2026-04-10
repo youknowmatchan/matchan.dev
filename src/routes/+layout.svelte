@@ -7,11 +7,11 @@
 </script>
 
 <div class="bg-ctp-base text-ctp-text min-h-screen flex flex-col">
-	<Navbar />
+	<div class="sticky top-0 z-50"><Navbar /></div>
 
 	<main class="flex-grow w-full mx-auto p-4 sm:p-6 md:p-8">
 		{@render children()}
 	</main>
 
-	<Footer />
+	<div class="sticky bottom-0"><Footer /></div>
 </div>

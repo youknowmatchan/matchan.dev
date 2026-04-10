@@ -14,7 +14,7 @@
       <p class="pt-2">
         You can find me on 
         <a class="text-ctp-green-300" href="https://github.com/youknowmatchan" target="_blank" rel="noopener noreferrer">Github</a>, 
-        <a class="text-ctp-green-300" href="https://www.instagram.com/youknowmatchan/" target="_blank" rel="noopener noreferrer">Instagram</a>, 
+        <a class="text-ctp-green-300" href="https://www.linkedin.com/in/nattapong-arun-4b3133273/" target="_blank" rel="noopener noreferrer">LinkedIn</a>, 
         <a class="text-ctp-green-300" href="https://twitter.com/youknowmatchan" target="_blank" rel="noopener noreferrer">X (Twitter)</a> for posts and any cool stuff!
          you can also see the <a class="text-ctp-green-300" href="/about">about</a> page to know more about me.
       </p>
