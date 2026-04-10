@@ -2,7 +2,7 @@
   <title>About</title>
 </svelte:head>
 
-<div class=" rounded-xl border-ctp-green-500 p-8 flex justify-center">
+<div class="p-8 flex justify-center">
   <div class="flex items-start gap-8 max-w-6xl w-full pt-8 pb-40">
     <div class="flex-1">
       <h1 class="text-3xl">Nattapong Arun (<span class="text-ctp-green-500">matchan</span>)</h1>
@@ -18,7 +18,7 @@
           <li><span class="font-semibold">Education</span></li>
             <ul class="list-disc pl-6">
               <li><span class="font-semibold">Cambridge Hieghschool</span> (High School), 2024-2026, NCEA Level 3 (Not Out Yet)</li>
-              <li><span class="font-semibold">Assumption Samutprakarn</span> (Middle School), 2020-2024 , Sci-Math Program (GPAX 3.86)</li>
+              <li><span class="font-semibold">Assumption Samutprakarn</span> (Middle School), 2020-2024, Sci-Math Program (GPAX 3.86)</li>
             </ul>
           <br>
           <li><span class="font-semibold">Programming</span></li>

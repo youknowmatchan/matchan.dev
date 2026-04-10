@@ -8,7 +8,7 @@
       <h1 class="text-4xl font-bold mb-4">Get In Touch</h1>
       <p>Here are some the way you can contact me,</p>
     </div>
-    <div class="rounded-lg shadow-md p-8 mb-8">     
+    <div class="rounded-lg shadow-md p-8 mb-8 bg-ctp-mantle">     
       <div class="grid gap-4 md:grid-cols-2">
         <a 
           href="mailto:mtc@matchan.dev"
