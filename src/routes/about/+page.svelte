@@ -9,7 +9,7 @@
       <p class="text-ctp-subtext0">[they/them]</p>
       <p class="pt-2">
         <span class="text-ctp-green-400">Hey!</span> I'm Nattapong Arun (นาถพงษ์ อรุณ), also known by my screen name 
-        <span class="text-ctp-green-400">matchan</span>. I'm a currently a Year 13 internatinal student in New Zealand, and I'm focus on Computer Science and Applied Math.
+        <span class="text-ctp-green-500">matchan</span>. I'm a currently a Year 13 internatinal student in New Zealand, and I'm focus on Computer Science and Applied Math.
       </p>
       <br>
       <p class="pt-2">Here are some important things about me : </p>

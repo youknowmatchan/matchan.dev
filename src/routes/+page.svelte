@@ -9,7 +9,7 @@
       <p class="text-ctp-subtext0">[they/them]</p>
       <p class="pt-2">
         This is the homepage of Nattapong Arun (นาถพงษ์ อรุณ), also known by my screen name 
-        <span class="text-ctp-green-400">matchan</span>. I'm currently studying at Cambridge Highschool in New Zealand as an international student. I'm mainly working on Computer Science related projects, as well as competing in Competitive Programming Competitions.
+        <span class="text-ctp-green-500">matchan</span>. I'm currently studying at Cambridge Highschool in New Zealand as an international student. I'm mainly working on Computer Science related projects, as well as competing in Competitive Programming Competitions.
       </p>
       <p class="pt-2">
         You can find me on 
