@@ -7,13 +7,23 @@
 </script>
 
 <div class="latte">
-	<div class="bg-ctp-base text-ctp-text min-h-screen flex flex-col">
-		<div class="sticky top-0 z-50"><Navbar /></div>
+	<div class="min-h-screen bg-rice-paper px-4 py-8 text-ink-green sm:px-6 sm:py-12 md:px-8 md:py-16">
+		<div class="mx-auto max-w-5xl overflow-hidden border border-jade bg-rice-light shadow-sm">
+			<header class="border-b border-jade bg-rice-light py-2 md:px-8 text-center">
+				<a class="text-xl font-semibold text-ink-green" href="/">♡ matchan's teahouse ♡</a>
+			</header>
 
-		<main class="flex-grow w-full mx-auto p-4 sm:p-6 md:p-8">
-			{@render children()}
-		</main>
+			<div class="flex flex-col md:flex-row">
+				<aside class="w-full shrink-0 border-b border-jade md:w-56 md:border-b-0 md:border-r">
+					<Navbar />
+				</aside>
 
-		<div class="sticky bottom-0"><Footer /></div>
+				<main class="min-w-0 flex-grow bg-rice-paper p-4 sm:p-6 md:p-8">
+					{@render children()}
+				</main>
+			</div>
+		</div>
+
+		<div class="mx-auto mt-4 max-w-6xl"><Footer /></div>
 	</div>
 </div>

@@ -1,14 +1,14 @@
 <svelte:head>
-  <title>Contact</title>
+  <title>♡ matchan's teahouse ♡</title>
 </svelte:head>
 
-<div class="min-h-screen py-12 px-4 pt-50">
+<div class="px-4">
   <div class="max-w-2xl mx-auto">
     <div class="text-center mb-12">
       <h1 class="text-4xl font-bold mb-4">Get In Touch</h1>
       <p>Here are some the way you can contact me,</p>
     </div>
-    <div class="rounded-lg shadow-md p-8 mb-8 bg-ctp-mantle">     
+    <div class="rounded-lg shadow-md p-8 bg-rice-light">
       <div class="grid gap-4 md:grid-cols-2">
         <a 
           href="mailto:mtc@matchan.dev"
