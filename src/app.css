@@ -3,25 +3,34 @@
 @plugin '@tailwindcss/typography'; */
 
 @theme {
-  --color-rice-paper: #eee8d2;
-  --color-rice-light: #f7f2df;
-  --color-jade: #78a878;
-  --color-jade-dark: #526f4d;
-  --color-moss: #60765a;
-  --color-ink-green: #294638;
-  --color-teal: #3e7565;
-  --color-bamboo: #a9c58a;
-  --color-vermilion: #b85c45;
+	--color-rice-paper: #eee8d2;
+	--color-rice-light: #f7f2df;
+	--color-jade: #78a878;
+	--color-jade-dark: #526f4d;
+	--color-moss: #60765a;
+	--color-ink-green: #294638;
+	--color-teal: #3e7565;
+	--color-bamboo: #a9c58a;
+	--color-vermilion: #b85c45;
 }
 
 body {
-  background-color: #eee8d2;
+	background-color: #eee8d2;
+}
+
+.site-background {
+	background-image:
+		linear-gradient(rgba(238, 232, 210, 0.86), rgba(238, 232, 210, 0.86)),
+		url('/background/wp15082445-japanese-bamboo-wallpapers.png');
+	background-position: center;
+	background-size: cover;
+	background-attachment: fixed;
 }
 
 a {
-  color: #3e7565;
+	color: #3e7565;
 }
 
 a:hover {
-  color: #526f4d;
+	color: #526f4d;
 }

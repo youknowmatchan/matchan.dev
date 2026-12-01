@@ -7,14 +7,16 @@
 </script>
 
 <div class="latte">
-	<div class="min-h-screen bg-rice-paper px-4 py-8 text-ink-green sm:px-6 sm:py-12 md:px-8 md:py-16">
+	<div
+		class="site-background min-h-screen px-4 py-8 text-ink-green sm:px-6 sm:py-12 md:px-8 md:py-16"
+	>
 		<div class="mx-auto max-w-5xl overflow-hidden border border-jade bg-rice-light shadow-sm">
-			<header class="border-b border-jade bg-rice-light py-2 md:px-8 text-center">
+			<header class="border-b border-jade bg-rice-light py-2 text-center md:px-8">
 				<a class="text-xl font-semibold text-ink-green" href="/">♡ matchan's teahouse ♡</a>
 			</header>
 
 			<div class="flex flex-col md:flex-row">
-				<aside class="w-full shrink-0 border-b border-jade md:w-56 md:border-b-0 md:border-r">
+				<aside class="w-full shrink-0 border-b border-jade md:w-56 md:border-r md:border-b-0">
 					<Navbar />
 				</aside>
 
