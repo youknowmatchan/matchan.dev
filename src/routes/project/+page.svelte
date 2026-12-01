@@ -1,5 +1,5 @@
 <svelte:head>
-  <title>♡ matchan's teahouse ♡</title>
+  <title>🍵 matchan's teahouse</title>
 </svelte:head>
 
 <div class="rounded-xl px-8 flex justify-center">

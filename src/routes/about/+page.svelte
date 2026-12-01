@@ -1,40 +1,14 @@
 <svelte:head>
-  <title>♡ matchan's teahouse ♡</title>
+  <title>🍵 matchan's teahouse</title>
 </svelte:head>
 
 <div class="px-8 flex justify-center">
   <div class="flex items-start gap-8 max-w-6xl w-full">
     <div class="flex-1">
-      <h1 class="text-3xl">Nattapong Arun (<span class="text-jade-dark">matchan</span>)</h1>
-      <p class="text-moss">[they/them]</p>
-      <p class="pt-2">
-              <span class="text-jade-dark">Hey!</span> I'm Nattapong Arun (นาถพงษ์ อรุณ), also known by my screen name 
-              <span class="text-jade-dark">matchan</span>. I'm a currently a Year 13 internatinal student in New Zealand, and I'm focus on Computer Science and Applied Math.
-      </p>
+      <h1 class="font-bold text-xl">About Me</h1>
+      <hr class=" border-dotted">
       <br>
-      <p class="pt-2">Here are some important things about me : </p>
-      <br>
-        <ul class="list-disc pl-6">
-          <li><span class="font-semibold">Education</span></li>
-            <ul class="list-disc pl-6">
-              <li><span class="font-semibold">Cambridge Highschool</span> (High School), 2024-2026, NCEA Level 3 (Not Out Yet)</li>
-            </ul>
-          <br>
-          <li><span class="font-semibold">Programming</span></li>
-            <ul class="list-disc pl-6">
-              <li><span class="font-semibold">Languages</span>: I'm the most familar with C++, JS, TS. but I also have used Python and C#.</li>
-              <li><span class="font-semibold">Framework</span>: I have used React and NextJS, but I'm currently using svelte as my main framework. I also used these framework alongside tailwindcss on almost all my web-based project.</li>
-              <li><span class="font-semibold">Tools</span>: I've been using arch linux as my daily drive for almost 2 years now but I have been tinkering with other linux distrubition before then, namely ubuntu from my dad's devices. I'm currently using gnome on linux and you can find my dotfiles <a class="text-teal" href="https://github.com/youknowmatchan/dotflies" target="_blank" rel="noopener noreferrer">here</a>. </li>
-            </ul>
-          <br>
-          <li><span class="font-semibold">Languages</span></li>
-          <ul class="list-disc pl-6">
-              <li><span class="font-semibold">Thai</span>: Native Level Proficientcy</li>
-              <li><span class="font-semibold">English</span>: Native Level Proficientcy</li>
-              <li><span class="font-semibold">Chinese</span>: HSK2</li>
-            </ul>
-        </ul>
+      <p>Hii, I'm <span class="text-ink-green font-semibold">matchan</span> [they/them] and I'm a CS student from thailand! I'm focus on Computer Science and Applied Math.</p>
     </div>
-
   </div>
 </div>
