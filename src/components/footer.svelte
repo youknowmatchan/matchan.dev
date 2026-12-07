@@ -1,5 +1,9 @@
+<script>
+  import TimeClock from './clock.svelte';
+</script>
+
 <footer>
     <div class="container mx-auto px-4 text-center text-moss">
-        <p>Made with <span class="text-pink-400">love</span> by matchan</p>
+        <p> It's currently  <TimeClock timeZone="Asia/Bangkok"/> where I live :3</p>
     </div>
 </footer>
