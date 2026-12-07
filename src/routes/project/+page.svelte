@@ -10,7 +10,7 @@
       <br>
       <div>
         <p class="pb-2 text-vermilion font-semibold">web.matchan.dev</p>
-        <p>It's currently the site you are standing on! It's my personal website and I built using Svelte and Tailwind CSS.</p>
+        <p>It's currently the site you are standing on! It's my personal website and I built using Svelte and Tailwind CSS. Although I have done personal website before this, they always felt bland and boring. This time I try to make this website with as much flavour of me as possible!</p>
       </div>
         <div class="grid gap-4 md:grid-cols-2 pt-4">
             <a 
